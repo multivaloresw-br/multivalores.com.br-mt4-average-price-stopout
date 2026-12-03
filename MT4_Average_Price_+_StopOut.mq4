@@ -1,7 +1,7 @@
 
 //+------------------------------------------------------------------+
 //|                  Average Price + StopOut                         |
-//|                  www.multivalores.com.br                                |
+//|                  www.multivalores.com.br                         |
 //+------------------------------------------------------------------+
 #property copyright "Joca + ChatGPT"
 #property indicator_chart_window
@@ -169,5 +169,3 @@ int OnCalculate(const int rates_total,
 
    return(rates_total);
 }
-
-//+------------------------------------------------------------------+
